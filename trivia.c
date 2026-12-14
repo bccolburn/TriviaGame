@@ -21,7 +21,7 @@ int main(){
 	printf("How many questions do you want? ");
 	scanf("%d", &qLimit);
 
-	if(qLimit < 1){ puts("bruh"); return -1; }
+	if(qLimit < 1){ puts("Invalid!"); return -1; }
 	if(qLimit > questionCount){ puts("I don't have that many questions!"); return -1; }
 
 
@@ -54,6 +54,6 @@ int main(){
 	// AFTER AMOUNT OF QUESTIONS, GIVE FINAL TOTAL
 	printf("\nYou got %d out of %d right! That's %d percent!\n", correct, qLimit, (correct*100) / (qLimit) );
 
-	if(correct == 0) { puts("You're an idiot! Study up!"); }
+	if(correct == 0) { puts("You got none of them correct! Study up!"); }
 
 }
